@@ -107,17 +107,15 @@ The true power of the learned latent space was evaluated on a series of tasks in
         <p align="center">
           <strong>Cluster 0</strong><br>
           <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/download%20(1).png?raw=true" alt="Cluster 0 3D structure" width="40%">
-          <br><em>(Cluster 0 Probs Distribution 그래프 URL을 여기에 추가하세요)</em>
+      
         </p>
         <p align="center">
           <strong>Cluster 1 (Beta-barrel)</strong><br>
           <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/download%20(2).png?raw=true" alt="Cluster 1 3D structure" width="40%">
-          <br><em>(Cluster 1 Probs Distribution 그래프 URL을 여기에 추가하세요)</em>
         </p>
         <p align="center">
           <strong>Cluster 2</strong><br>
           <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/download%20(3).png?raw=true" alt="Cluster 2 3D structure" width="40%">
-          <br><em>(Cluster 2 Probs Distribution 그래프 URL을 여기에 추가하세요)</em>
         </p>
         <hr>
         <p><strong>Examples of Generated Protein Structures</strong></p>
