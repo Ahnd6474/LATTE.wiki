@@ -2,9 +2,7 @@
 
 <h4>Researchers</h4>
 <ul>
- <li><b>Seongmin Ahn</b> (Corresponding Author, Team Lead, Main Coder)
-   <ul>
-     <li>Email: <a href="mailto:ahnd6474@gmail.com">ahnd6474@gmail.com</a></li>
+ <li><b>Danny Ahn</b> (Corresponding Author, Team Lead, Main Coder)
    </ul>
  </li>
  <li><b>Jooyoung Jung</b></li>
