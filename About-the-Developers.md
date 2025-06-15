@@ -5,7 +5,6 @@
  <li><b>Seongmin Ahn</b> (Corresponding Author, Team Lead, Main Coder)
    <ul>
      <li>Email: <a href="mailto:ahnd6474@gmail.com">ahnd6474@gmail.com</a></li>
-     <img src = "https://github.com/Ahnd6474/ESMS-VAE/blob/main/image.png?raw=true" width="100">
    </ul>
  </li>
  <li><b>Jooyoung Jung</b></li>
