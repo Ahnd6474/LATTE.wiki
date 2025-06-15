@@ -1,10 +1,8 @@
 <h3>About the Developers</h3>
 
-<p>This project was brought to life by a team of students from Daegu Science High School, with the support of their teacher.</p>
-
-<h4>Student Researchers</h4>
+<h4>Researchers</h4>
 <ul>
-  <li><b>Sungmin Ahn</b> (Corresponding Author, Team Lead, Main Coder)
+  <li><b>Seongmin Ahn</b> (Corresponding Author, Team Lead, Main Coder)
     <ul>
       <li>Email: <a href="mailto:ahnd6474@gmail.com">ahnd6474@gmail.com</a></li>
     </ul>
