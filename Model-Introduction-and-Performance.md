@@ -69,8 +69,6 @@ The model was trained on a subsample of the UniRef50 dataset. The final model wa
   <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/__results___31_0.png?raw=true" alt="mu distribution" width="48%">
   <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/__results___31_1.png?raw=true" alt="sigma distribution" width="48%">
   <br>
-  <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/__results___8_0.png?raw=true" alt="mu distribution 2" width="48%">
-  <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/__results___8_1.png?raw=true" alt="sigma distribution 2" width="48%">
 </p>
 
 #### Reconstruction and Generalization
