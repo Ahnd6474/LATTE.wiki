@@ -59,6 +59,11 @@ $$L=\lambda(L_{MSE}+L_{COS})+\alpha\cdot L_{CE}+\beta\cdot L_{KL}$$
 The model was trained on a subsample of the UniRef50 dataset. The final model was selected from epoch 380, as it showed a healthy, active KL divergence value of 0.048, avoiding the KL vanishing problem.
 </p>
 
+#### Training History
+<p align="center">
+  <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/image%20(2).png?raw=true" alt="Training and Validation Loss Curves" width="90%">
+</p>
+
 #### Latent Space Distributions
 <p align="center">
   <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/__results___31_0.png?raw=true" alt="mu distribution" width="48%">
@@ -86,6 +91,11 @@ The true power of the learned latent space was evaluated on a series of tasks in
             <li><strong>Excitation Wavelength RMSE</strong>: 2.7 nm </li>
             <li><strong>Emission Wavelength RMSE</strong>: 3.8 nm </li>
         </ul>
+        <p align="center">
+          <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/__results___9_0%20(1).png?raw=true" alt="fluorescence classification" width="32%">
+          <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/__results___9_1%20(1).png?raw=true" alt="emission length prediction" width="32%">
+          <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/__results___9_2%20(1).png?raw=true" alt="absorption length prediction" width="32%">
+        </p>
     </li>
     <li><strong>Generation of Novel Functional Proteins</strong>:
         <ul>
@@ -94,5 +104,27 @@ The true power of the learned latent space was evaluated on a series of tasks in
             <li>Sequences generated from Cluster 1 had a <strong>100% success rate</strong> of being classified as functional FPs.</li>
             <li>Crucially, 3D structure predictions of these generated sequences revealed that Cluster 1 proteins formed the iconic <strong>beta-barrel structure</strong> characteristic of GFP, confirming that the latent space successfully captured complex structural features.</li>
         </ul>
+        <p align="center">
+          <strong>Cluster 0</strong><br>
+          <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/download%20(1).png?raw=true" alt="Cluster 0 3D structure" width="40%">
+          <br><em>(Cluster 0 Probs Distribution 그래프 URL을 여기에 추가하세요)</em>
+        </p>
+        <p align="center">
+          <strong>Cluster 1 (Beta-barrel)</strong><br>
+          <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/download%20(2).png?raw=true" alt="Cluster 1 3D structure" width="40%">
+          <br><em>(Cluster 1 Probs Distribution 그래프 URL을 여기에 추가하세요)</em>
+        </p>
+        <p align="center">
+          <strong>Cluster 2</strong><br>
+          <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/download%20(3).png?raw=true" alt="Cluster 2 3D structure" width="40%">
+          <br><em>(Cluster 2 Probs Distribution 그래프 URL을 여기에 추가하세요)</em>
+        </p>
+        <hr>
+        <p><strong>Examples of Generated Protein Structures</strong></p>
+        <p align="center">
+            <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/image1.png?raw=true" alt="Selected Protein 1" width="32%">
+            <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/image2%20(1).png?raw=true" alt="Selected Protein 2" width="32%">
+            <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/image9%20(1).png?raw=true" alt="Selected Protein 3" width="32%">
+        </p>
     </li>
 </ul>
