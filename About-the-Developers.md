@@ -1,6 +1,8 @@
 <h3>About the Developers</h3>
 
 <h4>Researchers</h4>
+<ul>
+
  <li><b>Danny Ahn</b> (Corresponding Author, Team Lead, Main Coder)
  <li><b>Jooyoung Jung</b></li>
  <li><b>Shihyun Moon</b></li>
