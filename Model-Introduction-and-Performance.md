@@ -107,7 +107,6 @@ The true power of the learned latent space was evaluated on a series of tasks in
         <p align="center">
           <strong>Cluster 0</strong><br>
           <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/download%20(1).png?raw=true" alt="Cluster 0 3D structure" width="40%">
-      
         </p>
         <p align="center">
           <strong>Cluster 1 (Beta-barrel)</strong><br>
