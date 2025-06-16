@@ -4,8 +4,9 @@
 
 ***
 ## Structure of model
-<img src= "https://raw.githubusercontent.com/Ahnd6474/ESMS-VAE/refs/heads/main/img/struct.png", width = "600">
-
+<p align="center">
+<img src= "https://raw.githubusercontent.com/Ahnd6474/ESMS-VAE/refs/heads/main/img/struct.png">
+</p>
 ### The Challenge with Protein VAEs
 <p>
 Traditional Variational Autoencoders (VAEs) applied to protein engineering often face significant challenges. Sequence-based models, in particular, show definitive limits on their ability to generalize to unseen proteins, accurately reconstruct sequences, and capture meaningful biological information within their latent space. While early models used Multiple Sequence Alignments (MSAs) to provide richer input , single-sequence VAEs that followed often had only moderate reconstruction rates.
