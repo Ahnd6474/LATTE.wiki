@@ -3,6 +3,8 @@
 <p>This page provides a detailed look at the architecture, methodology, and performance of ESMS VAE.</p>
 
 ***
+## Structure of model
+<img src= "https://raw.githubusercontent.com/Ahnd6474/ESMS-VAE/refs/heads/main/img/struct.png", width = "600">
 
 ### The Challenge with Protein VAEs
 <p>
