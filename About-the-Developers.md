@@ -4,7 +4,6 @@
 <ul>
 
  <li><b>Danny Ahn</b> (Corresponding Author, Team Lead, Main Coder)</li>
-<img src= "https://raw.githubusercontent.com/Ahnd6474/ESMS-VAE/refs/heads/main/img/image.png", width = "150">
 <li><b>Minjae Lee</b></li>
 <img src= "https://raw.githubusercontent.com/Ahnd6474/ESMS-VAE/refs/heads/main/img/minjae.jpg", width = "150">
  
