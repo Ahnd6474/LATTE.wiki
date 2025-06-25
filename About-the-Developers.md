@@ -5,6 +5,7 @@
 
  <li><b>Danny Ahn</b> (Corresponding Author, Team Lead, Main Coder)</li>
 <img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/image.png?raw=true" alt="Selected Protein 2" width="32%">
+<br>
 `<a href="mailto:﻿"ahnd6474@gmail.com">ahnd6474@gmail.com</a>`
 World Best Protein AI Coder
 <li><b>Minjae Lee</b></li>
