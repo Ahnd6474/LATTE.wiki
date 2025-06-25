@@ -4,6 +4,8 @@
 <ul>
 
  <li><b>Danny Ahn</b> (Corresponding Author, Team Lead, Main Coder)</li>
+`<a href="mailto:﻿"ahnd6474@gmail.com">ahnd6474@gmail.com</a>`
+World Best Protein AI Coder
 <li><b>Minjae Lee</b></li>
  
 <li><b>Jooyoung Jung</b></li>
