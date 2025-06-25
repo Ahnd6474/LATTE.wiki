@@ -129,3 +129,5 @@ The true power of the learned latent space was evaluated on a series of tasks in
 
 #### DMS test
 ESMS VAE achieved state-of-the-art performance on the DMS benchmark for predicting protein mutational effects. Under supervised conditions on 162 datasets with sequence lengths ≤512, it attained a Spearman ρ of 0.7779, surpassing the previous SOTA of 0.6982 by 11.4%.
+<img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/DMS_rho.png?raw=true" alt="dms" width="50%">
+<img src="https://github.com/Ahnd6474/ESMS-VAE/blob/main/img/DMS.png?raw=true" alt="dms" width="100%">
