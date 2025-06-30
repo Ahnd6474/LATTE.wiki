@@ -34,3 +34,12 @@ After training, you can explore the latent space with the clustering and regress
 ## Pretrained Model
 
 The file `models/vae_epoch380.pt` contains weights trained for 380 epochs. Load this checkpoint in the main notebook to reconstruct sequences or generate new examples.
+
+## Building Documentation
+
+The `vae_module/docs` directory includes a minimal Sphinx configuration. After
+installing the dependencies you can generate HTML documentation with:
+
+```bash
+sphinx-build -b html vae_module/docs docs/html
+```
