@@ -1,6 +1,6 @@
-<h1>ESMS VAE: A Structure-Informed Variational Autoencoder for Protein Engineering</h1>
+<h1>ESM VAE: A Structure-Informed Variational Autoencoder for Protein Engineering</h1>
 
-<p>Welcome to the official Wiki for the ESMS VAE project. This project introduces a novel Variational Autoencoder that is explicitly trained to understand the structural properties of proteins by using a custom, structure-informed loss function.</p>
+<p>Welcome to the official Wiki for the ESM VAE project. This project introduces a novel Variational Autoencoder that is explicitly trained to understand the structural properties of proteins by using a custom, structure-informed loss function.</p>
 
 <p>This Wiki contains all the information you need to understand, install, and use our model for your own protein engineering research.</p>
 
